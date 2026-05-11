@@ -11,7 +11,7 @@ Desenvolver uma aplicação de rede social focada em jogos, onde os utilizadores
 * **S (Específico):** Criar uma API RESTful completa com autenticação JWT, integração com PostgreSQL via Prisma e documentação profissional.
 * **M (Mensurável):** Concluir 100% dos requisitos listados no checklist de desenvolvimento e obter o deploy funcional.
 * **A (Atingível):** Utilizar o stack tecnológico estudado (Node.js e TypeScript) para resolver um problema de interesse pessoal (Games).
-* **R (Relevante):** Produzir um projeto "grande" para o portfólio, demonstrando competências técnicas de backend e competências de gestão aprendidas na ETEC.
+* **R (Relevante):** Produzir um projeto "grande" para o portfólio, demonstrando competências técnicas de backend e competências de gestão aprendidas no SENAI.
 * **T (Temporal):** Finalizar o desenvolvimento, testes e documentação num ciclo de 20 semanas.
 
 ## 3. Descrição do Projeto e Principais Requisitos
@@ -30,7 +30,7 @@ O projeto consiste numa ponte de comunicação (API) que permite:
 ## 4. Equipe do Projeto
 * **Gerente do Projeto:** Gustavo Vitor de Paula Souza (Responsável por prazos e arquitetura).
 * **Desenvolvedor Backend:** Gustavo Vitor (Execução do código e modelagem de dados).
-* **Patrocinador (Sponsor):** Professores da ETEC/SENAI e Coordenação de curso.
+* **Patrocinador (Sponsor):** Professores do SENAI e Coordenação de curso.
 
 ## 5. Premissas e Restrições
 * **Premissas:** * Disponibilidade de acesso à internet para deploy na nuvem.
